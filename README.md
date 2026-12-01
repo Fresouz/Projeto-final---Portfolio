@@ -6,7 +6,7 @@ Portfólio pessoal desenvolvido como projeto final da disciplina de Desenvolvime
 
 ## 🔗 Acesso ao Site
 
-> 🔧 Deploy no GitHub Pages será configurado em breve.
+Acesse o portfólio publicado no GitHub Pages: [Portfólio — Davi Freitas Souza](https://fresouz.github.io/Projeto-final---Portfolio/)
 
 ---
 
